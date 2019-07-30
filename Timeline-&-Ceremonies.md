@@ -1,25 +1,25 @@
 # Timeline
 ## Start
-15th July 2019
+DD MM YYYY
 ## Duration
-6 weeks
+X weeks
 ## End
-23rd August 2019
+DD MM YYYY
 ## Sprint cycles
-Weekly
+Weekly / Fortnightly
 
 # Ceremonies
 ## Daily stand-up
-Weekdays, 9:30 - 9:50
+Weekdays, HH:MM - HH:MM
 
-@ [appear.in/fsa-incidents](https://appear.in/fsa-incidents)
+@ ...
 
 ## Show & tell
-Thursday, 14:00 - 15:00
+Thursday, HH:MM - HH:MM
 
-@ Clive House, Incident & Resilience Suite / Dial in details sent in calendar invite
+@ ...
 
 ## Retrospective & sprint planning
-Thursday, 15:00 - 16:30 
+Thursday, HH:MM - HH:MM 
 
-@ Clive House / [appear.in/fsa-incidents](https://appear.in/fsa-incidents)
+@ ...
