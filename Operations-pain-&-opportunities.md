@@ -1,7 +1,7 @@
 ## Operations pain
 
--Bullet
+- Bullet
 
 ## Operations opportunities
 
--Bullet
+- Bullet
