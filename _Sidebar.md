@@ -38,7 +38,6 @@
 **Technology**
 - [Technology overview](Technology-overview)
 - [Technology assets](Technology-assets)
-- [Memex](Memex)
 - [Common components](Common-components)
 - [Technology pain & opportunities](Technology-pain-&-opportunities)
 
