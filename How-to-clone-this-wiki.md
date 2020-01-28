@@ -8,6 +8,7 @@
 
 4. Clone source wiki repo
 
+`git clone git@github.com:notbinary/discovery-template.wiki.git`
 `git clone git@github.com:username/sourceRepoName.wiki.git`
 
 5. Clone new wiki repo
@@ -20,6 +21,7 @@
 
 7. Copy in the source wiki files
 
+`cp -r ../discovery-template.wiki/*.md ./`
 `cp -r ../sourceRepoName.wiki/*.md ./`
 
 8. Add all new files
