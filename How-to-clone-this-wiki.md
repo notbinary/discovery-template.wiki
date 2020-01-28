@@ -24,8 +24,10 @@ For another repo:
 
 7. Copy in the source wiki files
 
+For this one:
 `cp -r ../discovery-template.wiki/*.md ./`
 
+For another repo:
 `cp -r ../sourceRepoName.wiki/*.md ./`
 
 8. Add all new files
