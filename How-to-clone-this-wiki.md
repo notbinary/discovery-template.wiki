@@ -8,8 +8,10 @@
 
 4. Clone source wiki repo
 
+For this one:
 `git clone git@github.com:notbinary/discovery-template.wiki.git`
 
+For another repo:
 `git clone git@github.com:username/sourceRepoName.wiki.git`
 
 5. Clone new wiki repo
